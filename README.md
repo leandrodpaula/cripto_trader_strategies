@@ -1,1 +1,1 @@
-# cripto_trader_strategies
+# trader-bot
